@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+*.txt
+sentences_*
+*.json
+*.csv
+*.pdf
+.DS_Store
